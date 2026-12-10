@@ -17,7 +17,7 @@ data has historically undercounted.
 Experiences Survey, I asked what Black adolescents' school experiences look
 like when you stop averaging them together. Three groups emerged, marked by
 low, medium and high exposure to racial discrimination, and hopelessness rose
-with it. The numbers were never the point. The students are.
+with it. Story. Person. Data.
 
 **Publication.** Nylund-Gibson, K., Garber, A. C., Carter, D., Simon, O.,
 Arch, D. A. N., Chan, M., Whaling, K., Lawrie, S. I., & Tartt, E. (2023). Ten
